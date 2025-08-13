@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    
+</head>
+<body>
+
+
+    <script>
+    let button=document.createElement("button");
+    button.innerText="Click Me!"
+
+    let input=document.createElement("input");
+
+    document.querySelector("body").append(button);    
+    document.querySelector("body").append(input);    
+
+    button.setAttribute("id","btn");
+    input.setAttribute("placeholder","Username");
+
+    let btn=document.querySelector("#btn");
+    btn.style.backgroundColor="blue";
+    btn.style.color="white";
+
+    let h1=document.createElement("h1");
+    h1.innerHTML="<u>DOM practise<u>";
+    h1.style.color="purple";  
+    document.querySelector("body").append(h1);    
+
+
+    let p=document.createElement("p");
+    p.innerHTML="Hy my name is : <b>Alishba Niaz<b>";
+    document.querySelector("body").append(p);    
+
+    </script>
+</body>
+</html>
